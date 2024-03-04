@@ -10,6 +10,16 @@ A horizontally scrolling shooter multiplayer arcade video game.
 
 R-Bus is designed to be cross-platform, available on **Windows**, **Linux**, and **MacOS**.
 
+## Screenshots
+
+![Connection](https://raw.githubusercontent.com/X-R-G-B/R-Bus/main/images/readme/Connection.png)
+
+
+![LobbySelection](https://raw.githubusercontent.com/X-R-G-B/R-Bus/main/images/readme/LobbySelection.png)
+
+
+![LobbyCreation](https://raw.githubusercontent.com/X-R-G-B/R-Bus/main/images/readme/LobbyCreation.png)
+
 ## :arrow_double_down: Installation
 
 Installing R-Bus is easy.
