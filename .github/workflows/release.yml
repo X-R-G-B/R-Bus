@@ -63,14 +63,14 @@ jobs:
 
       - name: Upload To Artifact
         if: github.ref != 'refs/heads/main'
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: r-type-windows.zip
           path: ./r-type-windows.zip
 
       - name: Upload To Artifact
         if: github.ref != 'refs/heads/main'
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: r-type-windows.exe
           path: ./r-type-windows.exe
@@ -99,14 +99,14 @@ jobs:
 
       - name: Upload To Artifact
         if: github.ref != 'refs/heads/main'
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: r-type-linux.tar.gz
           path: ./r-type-linux.tar.gz
 
       - name: Upload To Artifact
         if: github.ref != 'refs/heads/main'
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: r-type-linux.sh
           path: ./r-type-linux.sh
@@ -135,14 +135,14 @@ jobs:
 
       - name: Upload To Artifact
         if: github.ref != 'refs/heads/main'
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: r-type-macos.dmg
           path: ./r-type-macos.dmg
 
       - name: Upload To Artifact
         if: github.ref != 'refs/heads/main'
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: r-type-macos.zip
           path: ./r-type-macos.zip
