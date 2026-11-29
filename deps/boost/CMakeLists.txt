@@ -4,7 +4,7 @@ cmake_minimum_required(VERSION 3.15)
 include(FetchContent)
 FetchContent_Declare(
     Boost
-    URL "https://github.com/boostorg/boost/releases/download/boost-1.83.0/boost-1.83.0.tar.xz"
+    URL "https://github.com/boostorg/boost/releases/download/boost-1.92.0/boost-1.92.0-cmake.tar.xz"
     DOWNLOAD_EXTRACT_TIMESTAMP ON
     CMAKE_ARGS "-DCMAKE_BUILD_TYPE=Release" "-DCMAKE_CONFIGURATION_TYPES=\"Release;Release\"" "-DCONFIG=Release"
     DOWNLOAD_NO_PROGRESS FALSE

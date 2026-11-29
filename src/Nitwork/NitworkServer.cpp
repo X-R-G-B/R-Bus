@@ -355,7 +355,7 @@ namespace Nitwork {
             }
         } else {
             sendLobbyPid(
-                boost::asio::ip::udp::endpoint(boost::asio::ip::address::from_string(ownerIp), ownerPort),
+                boost::asio::ip::udp::endpoint(boost::asio::ip::make_address(ownerIp), ownerPort),
                 c_pid);
         }
 #endif
@@ -451,7 +451,7 @@ namespace Nitwork {
         };
         std::strcpy(packetInfo.msg.name, _serverInfos.name);
         boost::asio::ip::udp::endpoint mainServer = boost::asio::ip::udp::endpoint(
-            boost::asio::ip::address::from_string(_serverInfos.ownerInfos.ip),
+            boost::asio::ip::make_address(_serverInfos.ownerInfos.ip),
             _serverInfos.ownerInfos.port);
         Packet packet(
             packetInfo.action.magick,

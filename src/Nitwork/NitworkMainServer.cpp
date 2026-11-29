@@ -292,9 +292,9 @@ namespace Nitwork {
         std::vector<std::string> ips;
         boost::asio::io_context io_context;
         boost::asio::ip::tcp::resolver resolver(io_context);
-        boost::asio::ip::tcp::resolver::query query(boost::asio::ip::host_name(), "");
-        boost::asio::ip::tcp::resolver::iterator iter = resolver.resolve(query);
-        boost::asio::ip::tcp::resolver::iterator end;
+        boost::asio::ip::basic_resolver_results<boost::asio::ip::tcp> resolve_results = resolver.resolve(boost::asio::ip::host_name(), "");
+        boost::asio::ip::basic_resolver_iterator<boost::asio::ip::tcp> iter = resolve_results.begin();
+        boost::asio::ip::basic_resolver_iterator<boost::asio::ip::tcp> end = resolve_results.end();
 
         while (iter != end) {
             boost::asio::ip::tcp::endpoint ep = *iter;
