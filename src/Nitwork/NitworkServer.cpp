@@ -329,7 +329,7 @@ namespace Nitwork {
         }
         free(cmd);
         sendLobbyPid(
-            boost::asio::ip::udp::endpoint(boost::asio::ip::address::from_string(ownerIp), ownerPort),
+            boost::asio::ip::udp::endpoint(boost::asio::ip::make_address(ownerIp), ownerPort),
             pi.dwProcessId);
 #else
         pid_t c_pid = fork();
