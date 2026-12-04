@@ -18,12 +18,3 @@ if ($LASTEXITCODE -ne 0) {
         winget install --accept-package-agreements --accept-source-agreements CMake -e
     }
 }
-
-winget list -e NSIS
-if ($LASTEXITCODE -ne 0) {
-    if ($args.Count -gt 0 -and $args[0] -eq '--interactive') {
-        winget install --accept-package-agreements --accept-source-agreements NSIS -e -i
-    } else {
-        winget install --accept-package-agreements --accept-source-agreements CMake -e
-    }
-}

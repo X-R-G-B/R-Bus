@@ -42,6 +42,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Install NSIS
+        uses: repolevedavaj/install-nsis@1.3.0
+        with:
+          nsis-version: '3.13'
+
       - name: Install dependencies
         run: ./scripts/install-deps-windows.ps1
 
